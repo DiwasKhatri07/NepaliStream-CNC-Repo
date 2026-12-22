@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-22 08:02:38 UTC",
-  "latest_decode_run": "51004088783",
-  "latest_decode_status": "completed",
-  "latest_decode_conclusion": "failure",
+  "updated_utc": "2026-12-22 15:48:27 UTC",
+  "latest_decode_run": "51098351910",
+  "latest_decode_status": "in_progress",
+  "latest_decode_conclusion": "",
   "cs3_archives": 119,
   "kotlin_files": 119,
   "kotlin_lines": 1190,
