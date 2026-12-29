@@ -4,10 +4,10 @@
 
 | Metric | Value |
 |---|---:|
-| Last monitor update (UTC) | 2026-12-29 03:35:25 UTC |
-| Latest decode workflow | [52438647017](https://github.com/DiwasKhatri07/NepaliStream-CNC-Repo/actions/runs/52438647017) |
-| Latest workflow status | **completed** |
-| Latest workflow conclusion | **failure** |
+| Last monitor update (UTC) | 2026-12-29 11:39:28 UTC |
+| Latest decode workflow | [52511055162](https://github.com/DiwasKhatri07/NepaliStream-CNC-Repo/actions/runs/52511055162) |
+| Latest workflow status | **in_progress** |
+| Latest workflow conclusion | **** |
 | Decoded  archives | 119 |
 | Kotlin files | 119 |
 | Kotlin lines | 1190 |
